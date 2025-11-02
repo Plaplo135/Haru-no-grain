@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haru Urara</title>
+  <meta name="author" content="Yuhan Wang">
+  <meta name="description" content="A educational page based on the Japanese Race horse, Haru Urara.">
+  <meta name="keywords" content="Haru Urara, Horse, Japan, Racing, Education, Memorial, Tribute, Uma Musume">
+  <link rel="icon" href="images/flower-icon.png"> <!--ADD HORSE ICON HERE, REPLACE FLOWER-->
+
+  <!-- Linking Swiper JS-->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <!-- Font Import -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"> 
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!--Linking Bootstrap-->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+    crossorigin="anonymous"
+  >
+
+  <!--Linking Shoelace-->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/light.css" />
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/shoelace-autoloader.js"></script>
+
+  <!--Stylesheet Link-->
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!--====================================
+  =               Navbar                 =
+  =====================================-->
+  <nav class="navbar">
+    <button
+      class="btn btn-primary"
+      type="button"
+      data-bs-toggle="offcanvas"
+      data-bs-target="#offcanvasRight"
+      aria-controls="offcanvasRight"
+    >
+      MENU
+    </button>
+
+    <div
+      class="offcanvas offcanvas-end"
+      tabindex="-1"
+      id="offcanvasRight"
+      aria-labelledby="offcanvasRightLabel"
+    >
+      <div class="offcanvas-header">
+        <h5 id="offcanvasRightLabel">Menu</h5>
+        <button
+          type="button"
+          class="btn-close text-reset"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        ></button>
+      </div>
+
+      <div class="offcanvas-body">
+        <div>
+          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+            <li class="nav-item">
+              <a class="nav-link-off" href="#about">About Haru Urara</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link-off" href="#timeline">Timeline</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link-off" href="#memorial">Memorial</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link-off" href="#gallery">Gallery</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="flower-icon">
+      <a href="index.html">
+        <img src="images/flower-icon.png" alt="Sakura" id="hero-flower">
+      </a>
+    </div>
+  </nav>
+
+  <!--====================================
+  =            Hero Section              =
+  =====================================-->
+  <div class="hero">
+    <div class="title-container">
+      <h1 class="hero-main-heading">
+        <img src="images/hero-title.png" alt="'SHINING STAR OF LOSERS EVERYWHERE'">
+      </h1>
+
+      <div class="hero-sub-heading">
+        <h2 class="sub-heading-title">HARU URARA</h2>
+        <h2 class="sub-heading">the loser of Kochi Racetrack</h2>
+      </div>
+    </div>
+
+    <div class="hero-background">
+      <img class="hero-foreground" id="flowers-right" src="images/flowers-right.png" alt="Flowers">
+      <img class="hero-foreground" id="flowers-left" src="images/flowers-left.png" alt="Flowers">
+
+      <div class="dirt-and-horse-container">
+        <img class="hero-foreground" id="haru-para" src="images/haru-para.png" alt="Haru Urara Racing">
+        <img class="hero-foreground" id="shadow-para-2" src="images/shadow-para-2.png" alt="Shadow horse running">
+        <img class="hero-foreground" id="shadow-para" src="images/shadow-para.png" alt="Shadow horse running">
+        <img class="hero-bkr" id="dirt-para" src="images/dirt-para.png" alt="Dirt track">
+      </div>
+
+      <img class="hero-bkr" id="background-leaves-para" src="images/background-leaves-para.png" alt="Background bush">
+      <img class="hero-foreground" id="light-para" src="images/light-para.png" alt="Spotlight">
+    </div>
+
+    <div class="hero-divider">
+      <img class="hero-divide-img" src="images/hero-divide-img.png" alt="Divider">
+    </div>
+  </div>
+
+<!--====================================
+  =            ABOUT Section             =
+  =====================================-->
+  <section class="about" id="about">
+    <div class="about-flower-img scroll-fade-up">
+      <img src="images/flower-haru.png" alt="Haru with Flower" id="about-haru-img">
+    </div>
+
+    <div class="about-content scroll-fade-up">
+      <div class="about-content-text">
+        <h2 class="about-heading">Haru Urara</h2>
+        <div class="about-text">
+          <p>
+            In the world of horse racing, where victory is everything, one horse from Hokkaido, Japan, became a national icon for never winning. Haru Urara, foaled on February 27, 1996, captured the hearts of a nation not with her lackluster speed, but her persistence. Despite a noble lineage—sired by Nippo Teio and related to the legendary Northern Dancer, Haru Urara finished a staggering 113 races without a single first-place finish. During a time of economic hardship in Japan, her refusal to give up became a powerful symbol of hope and resilience. Crowds flocked to see her run, betting on her not to win, but simply to cheer her on. Known affectionately as "the shining star of the losers," she taught a generation that the true measure of success isn't always about winning, but about the courage to keep trying. Haru Urara passed away on September 9, 2025, leaving a legacy defined not by an empty trophy case, but by the millions of people she inspired.
+          </p>
+        </div>
+
+        <a class="abt-button" href="https://www.jbis.jp/horse/0000307965/" target="_blank">
+          <span class="button__text">Racing Record</span>
+          <i class="button__icon fa fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="about-img scroll-fade-up">
+      <img src="images/about-haru.png" alt="Haru Running" id="haru-running">
+      <div class="icons scroll-fade-up" style="animation-delay: 0.4s">
+        <img class="icon" src="images/sakura-about-icon.png" alt="Sakura Icon">
+        <img class="icon" src="images/girrafe-about-icon.png" alt="Giraffe Icon">
+        <img class="icon" src="images/elephant-about-icon.png" alt="Elephant Icon">
+        <img class="icon" src="images/hellokitty-about-icon.png" alt="Hello Kitty Icon">
+      </div>
+    </div>
+
+    <div class="about-bubble-character">
+      <img src="images/bubble-character.png" alt="mini Haru">
+    </div>
+
+    <div class="about-divider">
+      <img class="about-divide-img" src="images/about-divide-img.png" alt="Divider">
+    </div>
+  </section>
+
+  <!--====================================
+  =            Timeline Section          =
+  =====================================-->
+ <section class="timeline-section" id="timeline">
+    <div class="timeline-heading">
+      <img src="images/glorious-spring-title.png" alt="Glorious Spring" class="timeline-title-image"> <!--ADD TIMELINE TITLE IMG HERE-->
+      <h2 class="timeline-title">Timeline</h2>
+    </div>
+
+    <div class="timeline-border-heading">
+      <img src="images/timeline-title.png" class="timeline-border" alt="Timeline title"> <!--ADD TIMELINE TITLE IMG HERE-->
+    </div>
+
+    <div class="timeline">
+      <img src="images/scrolling-horse.png" id="scrolling-horse" alt="A scrolling horse icon">
+
+      <div class="timeline-item left">
+        <div class="content">
+          <i class="fa-solid fa-code"></i>
+          <h2>1996</h2>
+          <ul>
+            <li>
+              Haru Urara is foaled (born) at Nobuta Bokujo, Hokkaido.
+              Breeder Nobuto Bokulo tried to auction her and was surprisingly unsuccessful. So, with seemingly wonderful racing bloodlines, he trained her to race at his farm.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item right">
+        <div class="content">
+          <i class="fa-solid fa-laptop-code icon"></i>
+          <h2>1998</h2>
+          <ul>
+            <li>On November 17 of 1998, Haru makes her racing debut at Kochi Racetrack. She finishes last (5th) in her first race.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item left">
+        <div class="content">
+          <i class="fas fa-magic icon"></i>
+          <h2>1999-2002</h2>
+          <ul>
+            <li>Haru competes regularly, generally going at a pace of 2 to 3 races her monthly at Kochi for local and regional races. </li>
+            <li>During this time, she achieves 0 wins!</li>
+            <li>
+              Her trainer (Dai Muneishi) contemplated retiring her or even putting her down as thoroughbred horses that don't win are killed. However, he couldn’t bring himself to do it, as Haru seemed insistent on continuing to race, despite her continuous losses. She was transferred to live at Kochi Racetrack and saved from an early death.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item right">
+        <div class="content">
+          <i class="fas fa-rocket icon"></i>
+          <h2>June 2003</h2>
+          <ul>
+            <li>Haru's losing streak reaches 88 consecutive losses. </li>
+            <li>The announcer (Koji Haseguchi) at Kochi had kept track of her record so that one day he'd be able to say that after "X number of races, Haru Urara had finally won".</li>
+            <li>
+              After reporting Haru's 92nd loss to a local newspaper to bring attention to the Racetrack that to keep it from closing, it struck a nerve with the population  of Japan during The Lost Decade.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item left">
+        <div class="content">
+          <i class="fas fa-database icon"></i>
+          <h2>September 2003</h2>
+          <ul>
+            <li>Due to her newfound popularity, the Japanese Horse Racing Association introduces a service to stamp betting tickets relates to Haru Urara.</li>
+            <li>
+              There betting slips became used as o-mamori (amulets) for protection for traffic safety, due to a pun in Japanese (“ataranai” means "won’t win/lose a bet" but also sounds like “won’t be hit/avoid accident”) on the word for losing.
+            </li>
+            <li>However, many also took the slips as a general lucky charm and reminder to persevere. </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item right">
+        <div class="content">
+          <i class="fas fa-rocket icon"></i>
+          <h2>March 22, 2004</h2>
+          <ul>
+            <li>Her most famous races occurs when jockey, Yutaka Take, announces that he would be riding Haru (extremely well regarded Jokey of his generation).</li>
+            <li>
+              More than 13,000 spectators show up at Kochi Racetrack and for its first time in its history, has to place a limit to the gate due to crowd. Haru runs her 106th consecutive loss. Bets placed on her in that race total ¥121,751,200.
+            </li>
+            <li>She finishes 10th of 11!</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item left">
+        <div class="content">
+          <i class="fas fa-database icon"></i>
+          <h2>August 2004</h2>
+          <ul>
+            <li>Haru Urara runs her final race. She retires with a record of 113 races and 0 wins. </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item right">
+        <div class="content">
+          <i class="fas fa-rocket icon"></i>
+          <h2>Retirement</h2>
+          <ul>
+            <li>
+              Mihoko Anzai, a respected reporter took over Haru Urara shortly after her retirement, however she abused Haru and forced her on tours around Japan whilst neglecting the horse's needs and scammed fans in sales, generating almost 2 million yen to creating a fake fundraiser for breeding fees with Stay Gold and Deep Impact.
+            </li>
+            <li>Thankfully in 2013, Haru is transferred to Matha Farm in Onjuku, Chiba Prefecture, where she lives out her retirement in peace.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item left">
+        <div class="content">
+          <i class="fas fa-database icon"></i>
+          <h2>July 2025</h2>
+          <ul>
+            <li>
+              Renewed international attention for her occurs as the game Uma Musume: Pretty Derby is localised and a new global audience becomes aware of her with her inclusion as a playable character.
+            </li>
+            <li>
+              Fans worldwide engage in online campaigns to donate ryegrass to her at Matha Farm, so much so that the donation website become overloaded due to donations.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item right">
+        <div class="content">
+          <i class="fas fa-rocket icon"></i>
+          <h2>Septemeber 2025</h2>
+          <ul>
+            <li>
+              Haru Urara becomes unwell (Sept 8) and despite veterinary care, passes away early on September 9, 2025, at Matha Farm surrounded by her caretakers.
+            </li>
+            <li>Cause of death: colic. She was aged 29 (approximately 91 in human years).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-background">
+      <img src="images/timeline-bush-left.png" class="bush-left" alt="bush-left">
+      <img src="images/timeline-bush-right.png" class="bush-right" alt="Bush-right">
+
+      <div class="timeline-divider">
+        <img class="timeline-divide-img" src="images/timeline-divide-img.png" alt="Cloud Divider">
+      </div>
+    </div>
+  </section>
+
+<!--====================================
+  =            Memorial Section          =
+  =====================================-->
+  <section class="memorial-section" id="memorial">
+    <div class="memorial-heading-wrapper">
+      <h2 class="memorial-heading">With Love and Spirit</h2>
+    </div>
+
+    <div class="memorial-content scroll-fade-up">
+      <div class="memorial-img scroll-fade-up">
+        <img src="images/memorial-haru.png" alt="Haru Urara Memorial">
+      </div>
+
+      <div class="memorial-icon">
+        <img class="memorial-icon-img" src="images/dove-icon.png" alt="Memorial Icon">
+        <img class="memorial-icon-img" src="images/sun-icon.png" alt="Memorial Icon">
+        <img class="memorial-icon-img" src="images/moon-icon.png" alt="Memorial Icon">
+        <img class="memorial-icon-img" src="images/rainbow-icon.png" alt="Memorial Icon">
+        <img class="memorial-icon-img" src="images/asterisks-icon.png" alt="Memorial Icon">
+        <img class="memorial-icon-img" src="images/bloom-icon.png" alt="Memorial Icon">
+      </div>
+    </div>
+
+    <!-- TESTIMONIALS-->
+    <section class="section-testimonial scroll-fade-up">
+      <div class="t-wrap">
+        <h2 class="visually-hidden">Testimonials</h2>
+
+        <div class="marquee">
+          <ul class="testimonial-list" id="testimonialList">
+            <!-- Testimonial 1-->
+            <li class="testimonial-item">
+              <figure class="testimonial-content">
+                <div class="t-quote">
+                  <img src="images/quote-icon.png" alt="">
+                </div>
+                <blockquote class="t-content">
+                  “Thank you Haru Urara, you have become my role model to never give up in life..”
+                </blockquote>
+                <figcaption class="testimonial-details">
+                  <span class="dot-line">
+                    <img src="images/dot-line.png" alt="Dot Line">
+                  </span>
+                  <span class="t-name">Kurt</span>
+                </figcaption>
+              </figure>
+            </li>
+
+            <!-- Testimonial 2-->
+            <li class="testimonial-item">
+              <figure class="testimonial-content">
+                <div class="t-quote">
+                  <img src="images/quote-icon.png" alt="">
+                </div>
+                <blockquote class="t-content">
+                  Haru never gave up, and I don’t want to either. Thank you Haru Urara. I hope times get better, but even in her death she’s betting lives. ”
+                </blockquote>
+                <figcaption class="testimonial-details">
+                  <span class="dot-line">
+                    <img src="images/dot-line.png" alt="Dot Line">
+                  </span>
+                  <span class="t-name">Frogpog</span>
+                </figcaption>
+              </figure>
+            </li>
+
+            <!-- Testimonial one-->
+            <li class="testimonial-item">
+              <figure class="testimonial-content">
+                <div class="t-quote">
+                  <img src="images/quote-icon.png" alt="">
+                </div>
+                <blockquote class="t-content">
+                  “Representative and staff, thank you very much for taking care of the Haruurara for many years. As a fan, I would like to thank you Haru. Thank you. Good luck to you. Play with your friends in the sky.”
+                </blockquote>
+                <figcaption class="testimonial-details">
+                  <span class="dot-line">
+                    <img src="images/dot-line.png" alt="Dot Line">
+                  </span>
+                  <span class="t-name">A fan of Haru Urara</span>
+                </figcaption>
+              </figure>
+            </li>
+
+            <!-- Testimonial one-->
+            <li class="testimonial-item">
+              <figure class="testimonial-content">
+                <div class="t-quote">
+                  <img src="images/quote-icon.png" alt="">
+                </div>
+                <blockquote class="t-content">
+                  “I am at Martha Farm. Many people have come to visit. As far as I know, it was great to be able to talk about memories of Urara and such.”
+                </blockquote>
+                <figcaption class="testimonial-details">
+                  <span class="dot-line">
+                    <img src="images/dot-line.png" alt="Dot Line">
+                  </span>
+                  <span class="t-name">Got_support</span>
+                </figcaption>
+              </figure>
+            </li>
+
+            <!-- Testimonial one-->
+            <li class="testimonial-item">
+              <figure class="testimonial-content">
+                <div class="t-quote">
+                  <img src="images/quote-icon.png" alt="">
+                </div>
+                <blockquote class="t-content">
+                  “Rest in peace, sweet girl Haru Urara. May you enjoy the celestial scenery and tasty ryegrass in heaven.”
+                </blockquote>
+                <figcaption class="testimonial-details">
+                  <span class="dot-line">
+                    <img src="images/dot-line.png" alt="Dot Line">
+                  </span>
+                  <span class="t-name">Tomoe</span>
+                </figcaption>
+              </figure>
+            </li>
+
+            <!-- Testimonial one-->
+            <li class="testimonial-item">
+              <figure class="testimonial-content">
+                <div class="t-quote">
+                  <img src="images/quote-icon.png" alt="">
+                </div>
+                <blockquote class="t-content">
+                  “I'm sorry I couldn't visit you Urara, but you were my favorite horse and changed my life, even if a little bit! I hope you can rest well. Thank you for taking care of Haru Urara up until now.”
+                </blockquote>
+                <figcaption class="testimonial-details">
+                  <span class="dot-line">
+                    <img src="images/dot-line.png" alt="Dot Line">
+                  </span>
+                  <span class="t-name">Shibe Draws</span>
+                </figcaption>
+              </figure>
+            </li>
+
+            <!-- Testimonial one-->
+            <li class="testimonial-item">
+              <figure class="testimonial-content">
+                <div class="t-quote">
+                  <img src="images/quote-icon.png" alt="">
+                </div>
+                <blockquote class="t-content">
+                  “I am glad that you ate fresh grass that can support horses from afar. I will also support Martha Farm's friends from now on. I remember Martha Farm's friends in heaven, my friends who ran in the race, and I ate carrots and fresh grass.”
+                </blockquote>
+                <figcaption class="testimonial-details">
+                  <span class="dot-line">
+                    <img src="images/dot-line.png" alt="Dot Line">
+                  </span>
+                  <span class="t-name">Kodakori@milk</span>
+                </figcaption>
+              </figure>
+            </li>
+
+            <!-- Testimonial one-->
+            <li class="testimonial-item">
+              <figure class="testimonial-content">
+                <div class="t-quote">
+                  <img src="images/quote-icon.png" alt="">
+                </div>
+                <blockquote class="t-content">
+                  “See you later Haru. Thank you to all the people in the farm that took care of her. From now on, September 9, is Haru Urara Day.”
+                </blockquote>
+                <figcaption class="testimonial-details">
+                  <span class="dot-line">
+                    <img src="images/dot-line.png" alt="Dot Line">
+                  </span>
+                  <span class="t-name">Aoiron Aoi</span>
+                </figcaption>
+              </figure>
+            </li>
+
+            <!-- Testimonial one-->
+            <li class="testimonial-item">
+              <figure class="testimonial-content">
+                <div class="t-quote">
+                  <img src="images/quote-icon.png" alt="">
+                </div>
+                <blockquote class="t-content">
+                  “Thank you, Ms. Miyahara. You have been constantly working hard to feed and groom Haru Urara and other horses on Matha Farm with a loving heart and unparalleled dedication. I wish you health and happiness.”
+                </blockquote>
+                <figcaption class="testimonial-details">
+                  <span class="dot-line">
+                    <img src="images/dot-line.png" alt="Dot Line">
+                  </span>
+                  <span class="t-name">M.K</span>
+                </figcaption>
+              </figure>
+            </li>
+
+            <!-- Testimonial one-->
+            <li class="testimonial-item">
+              <figure class="testimonial-content">
+                <div class="t-quote">
+                  <img src="images/quote-icon.png" alt="">
+                </div>
+                <blockquote class="t-content">
+                  “Thank you, Harula. You are a local hero of Kochi. I will not forget. ”
+                </blockquote>
+                <figcaption class="testimonial-details">
+                  <span class="dot-line">
+                    <img src="images/dot-line.png" alt="Dot Line">
+                  </span>
+                  <span class="t-name">Otake</span>
+                </figcaption>
+              </figure>
+            </li>
+
+            <!-- Testimonial one-->
+            <li class="testimonial-item">
+              <figure class="testimonial-content">
+                <div class="t-quote">
+                  <img src="images/quote-icon.png" alt="">
+                </div>
+                <blockquote class="t-content">
+                  “Thank you so much Umamusume for introducing me to haru urara... i never thought that i would like horses in real life but this game uma musume changed everything! ”
+                </blockquote>
+                <figcaption class="testimonial-details">
+                  <span class="dot-line">
+                    <img src="images/dot-line.png" alt="Dot Line">
+                  </span>
+                  <span class="t-name">Sansansan</span>
+                </figcaption>
+              </figure>
+            </li>
+
+            <!-- Testimonial one-->
+            <li class="testimonial-item">
+              <figure class="testimonial-content">
+                <div class="t-quote">
+                  <img src="images/quote-icon.png" alt="">
+                </div>
+                <blockquote class="t-content">
+                  “It's been almost a week since you passed, but I am still saddened by your departure. I know that you wouldn't want people to be sad, but you were a beacon of hope for people in a time where hardship It was prevalent. ”
+                </blockquote>
+                <figcaption class="testimonial-details">
+                  <span class="dot-line">
+                    <img src="images/dot-line.png" alt="Dot Line">
+                  </span>
+                  <span class="t-name">Riri</span>
+                </figcaption>
+              </figure>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="memorial-cards scroll-fade-up">
+      <div class="mem-card">
+        <img src="images/martha-farm.png" class="mem-card-img-top" alt="Martha Farm">
+        <div class="mem-card-body">
+          <h5 class="mem-card-title">Martha Farm</h5>
+          <p class="mem-card-text">Haru's racing track</p>
+          <a class="abt-button mem-button" href="https://www.matha-farm.com/" target="_blank">
+            <span class="button__text">Racing Record</span>
+            <i class="button__icon fa fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="mem-card">
+        <img src="images/kochi-racetrack.png" class="mem-card-img-top" alt="Kochi Racetrack">
+        <div class="mem-card-body">
+          <h5 class="mem-card-title">Kochi Racetrack</h5>
+          <p class="mem-card-text">Haru's retirement home</p>
+          <a class="abt-button mem-button" href="https://japanracing.jp/en/racing/go_racing/local_racecourses/n20.html" target="_blank">
+            <span class="button__text">Racing Record</span>
+            <i class="button__icon fa fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="memorial-divider-content">
+      <div class="memorial-divider">
+        <img class="memorial-divide-img" src="images/memorial-divide-img.png" alt="Divider">
+      </div>
+    </div>
+  </section>
+
+  <div class="memorial-flower-icon scroll-fade-up">
+    <img class="memorial-divide-flower-icon" src="images/flower-divider-icon.png" alt="Flower Icon">
+  </div>
+
+  <!--====================================
+  =            GALLERY Section           =
+  =====================================-->
+  <div class="footer-section">
+    <section class="gallery-section scroll-fade-up" id="gallery">
+      <div class="gallery-carousel-root">
+        <div class="gallery-carousel-outer">
+          <div class="gallery-carousel-container">
+            <div class="gallery-carousel-wrapper" id="galleryCarouselWrapper">
+              <!-- Slide 1 -->
+              <div class="gallery-carousel-slide">
+                <img src="images/gallery-encore.png" alt="Mountain Peak">
+                <h2 class="gallery-slide-title">Victory lap</h2>
+                <p class="gallery-slide-description">
+                  After her 106th consecutive loss, Haru Urara completed a celebratory lap with jockey Yutaka Take before a crowd of 13,000. Though she never won a race, her resilience and spirit made her a national symbol of perseverance.
+                </p>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="gallery-carousel-slide">
+                <img src="images/gallery-yutaka.png" alt="Mountain Peak">
+                <h2 class="gallery-slide-title">Yutaka Take</h2>
+                <p class="gallery-slide-description">
+                  On March 22, 2004, Japan’s top jockey Yutaka Take rode Haru Urara before a record crowd at Kochi Racetrack. Over 13,000 spectators gathered to witness the beloved mare’s 106th race, transforming her expected loss into a moment of national celebration.
+                </p>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="gallery-carousel-slide">
+                <img src="images/gallery-uma.png" alt="Mountain Peak">
+                <h2 class="gallery-slide-title">Visiting Haru</h2>
+                <p class="gallery-slide-description">
+                  In her retirement at Martha Farm, Haru Urara welcomed fans from across Japan who came to see the famed “Shining Star of Losers Everywhere.” Visitors brought flowers, carrots, toys, and prayers, celebrating the gentle mare's existance.
+                </p>
+              </div>
+
+              <!-- Slide 4 -->
+              <div class="gallery-carousel-slide">
+                <img src="images/gallery-lucky.png" alt="Mountain Peak">
+                <h2 class="gallery-slide-title">Lucky tickets</h2>
+                <p class="gallery-slide-description">
+                  Betting tickets bearing Haru Urara’s name became popular good-luck charms. Due to a Japanese pun on ataranai—meaning both “to lose a bet” and “to avoid being struck”—fans kept the tickets as talismans for traffic safety and perseverance.
+                </p>
+              </div>
+
+              <!-- Slide 5 -->
+              <div class="gallery-carousel-slide">
+                <img src="images/gallery-newspaper.png" alt="Mountain Peak">
+                <h2 class="gallery-slide-title">Sudden Fame</h2>
+                <p class="gallery-slide-description">
+                  Following her 92nd loss, a Kochi newspaper highlighted Haru Urara’s ongoing streak. The article sparked widespread public interest, bringing national attention to the mare and the Kochi Racetrack.
+                </p>
+              </div>
+            </div>
+
+            <div class="gallery-carousel-controls">
+              <button class="gallery-control-btn" id="galleryPrevBtn">
+                <img src="images/down-button.svg" id="down-button" alt="before-button">
+              </button>
+              <button class="gallery-control-btn" id="galleryNextBtn">
+                <img src="images/up-button.svg" id="up-button" alt="next-button">
+              </button>
+            </div>
+
+            <div class="gallery-carousel-indicators" id="galleryIndicators"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!--====================================
+  =          SUBSCRIBE AND FOOTER        =
+  =====================================-->
+  <div class="footer-section-background scroll-fade-up">
+    <div class="subscribe-section">
+      <h6 class="subscribe-heading">Subscribe to be the first to hear Horse Racing trivia!</h6>
+      <form class="subscribe-form" action="https://example.com/subscribe" method="post">
+        <input type="email" class="subscribe-input" placeholder="Enter your email" required>
+        <button type="submit" class="subscribe-button">Subscribe</button>
+      </form>
+    </div>
+
+    <div class="footer-anchor">
+      <div class="social-icons">
+        <div>
+          <ul class="nav-container">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#timeline">Timeline</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#memorial">Memorial</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Bootstrap Bundle with Popper -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"
+  ></script>
+
+  <!-- Site JS -->
+  <script src="main.js"></script>
+</body>
+</html>
